@@ -1,0 +1,6 @@
+# 各工况目录单独成包，便于按需取回。
+# 这些路径已在 .gitignore 中排除，因此不会进入 Git。
+
+[each]
+main/*/
+!main/**/.DS_Store

@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+
+# Simulation inputs and thermal-spike products.
+# Kept out of Git so .cloudpackinclude can archive them.
+main/
